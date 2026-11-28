@@ -1,0 +1,19 @@
+{
+  "name": "checkwin-online",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CheckWin chess: multiplayer online e treinamento para iniciantes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chess.js": "0.10.3",
+    "express": "4.21.2",
+    "socket.io": "4.8.1"
+  }
+}
